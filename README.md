@@ -32,8 +32,8 @@ python main.py
 
 | File | What it is |
 |---|---|
-| `notebooks/queue_optimiser_short.ipynb` | the analysis, start here |
-| `notebooks/Queue_Optimiser.ipynb` | the full process with every check |
+| `notebooks/queue_optimiser_short_version.ipynb` | the analysis, start here |
+| `notebooks/queue_optimiser_full_version.ipynb` | the full process with every check |
 | `main.py` | starts the app |
 | `app.py` | the Streamlit app |
 | `erlang.py` | the Erlang C functions |

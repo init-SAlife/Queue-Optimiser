@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+raw/
+bank.db
+bank_calls_clean_v2.csv
+__pycache__/
